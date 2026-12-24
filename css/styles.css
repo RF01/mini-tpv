@@ -1,0 +1,7 @@
+/*
+  MICRO-BLOQUE 1 — Estilos base (Flexbox/Grid, sin librerías externas)
+  TODO 1: Reset sencillo (* { box-sizing: border-box; margin: 0; padding: 0; }).
+  TODO 2: Da estilo al body (fuente sans-serif, fondo suave, centrado con Flexbox y min-height: 100vh).
+  TODO 3: Da estilo a la tarjeta principal (main / contenedor del formulario) y al botón.
+  TODO 4: Crea la clase .error (color rojo y tamaño pequeño) para mostrar validaciones en el DOM.
+*/

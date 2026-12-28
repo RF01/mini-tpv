@@ -5,3 +5,12 @@
   TODO 3: Da estilo a la tarjeta principal (main / contenedor del formulario) y al botón.
   TODO 4: Crea la clase .error (color rojo y tamaño pequeño) para mostrar validaciones en el DOM.
 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body{ font-family: Arial, Helvetica, sans-serif; background: burlywood; display: flex; justify-content: center; align-items: center; min-height: 100vh;}
+main{  min-height: auto;}
+button{ background-color: blue; }
+.error{ color: red; font-size: small;}

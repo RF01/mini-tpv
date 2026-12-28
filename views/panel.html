@@ -1,1 +1,24 @@
-<!-- TODO (Micro-bloques posteriores): Pantalla principal del TPV (catálogo + carrito + temporizador) -->
+<!--
+  MICRO-BLOQUE 4 — Pantalla Principal del TPV (views/panel.html)
+  Recuerda: estamos DENTRO de /views/, así que las rutas suben un nivel con ../
+  (y cuando termines, borra este comentario TODO igual que en index.html).
+
+  TODO 1: Estructura HTML5 (doctype, html lang="es", head, body).
+  TODO 2: En <head>, enlaza ../css/styles.css con <link rel="stylesheet" href="...">.
+  TODO 3: En <body>, crea:
+          - Un <header> con:
+            * <h1>Mini-TPV — Panel</h1>
+            * <p>Cajero: <span id="nombre-cajero"></span></p>
+            * <p>Oferta flash: <span id="temporizador">60</span>s</p>
+          - Un <main class="panel-grid"> con dos <section>:
+            * Sección Catálogo:
+              - <h2>Catálogo</h2>
+              - <input type="text" id="buscador" placeholder="Buscar producto...">
+              - <div id="lista-catalogo"></div>  (se llenará por DOM desde JS)
+            * Sección Carrito:
+              - <h2>Carrito</h2>
+              - <ul id="lista-carrito"></ul>     (se llenará por DOM desde JS)
+              - <p>Total: <strong id="total-carrito">0.00</strong> €</p>
+              - <button type="button" id="btn-finalizar">Finalizar venta</button>
+  TODO 4: Antes del cierre del body, enlaza ../js/views/panelView.js con <script type="module" src="..."></script>.
+-->

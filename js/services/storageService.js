@@ -22,3 +22,48 @@ export function obtenerCajero(){
         }
         return null;
 }
+
+
+/*
+  MICRO-BLOQUE 3 — Web Storage + JSON (UD2: CERO DOM aquí)
+  Recuerda: localStorage y sessionStorage SOLO guardan texto (strings).
+  Para guardar arrays/objetos: JSON.stringify(datos) al guardar y JSON.parse(texto) al leer.
+
+  TODO 3: Exporta guardarCarrito(carrito):
+          Guarda el array en sessionStorage con clave 'carritoActual' usando JSON.stringify.
+
+  TODO 4: Exporta obtenerCarrito():
+          Lee 'carritoActual' de sessionStorage.
+          Si (datos !== null) devuelve JSON.parse(datos); si no, devuelve [].
+
+  TODO 5: Exporta guardarHistorial(ventas):
+          Guarda el array en localStorage con clave 'historialVentas' usando JSON.stringify.
+
+  TODO 6: Exporta obtenerHistorial():
+          Lee 'historialVentas' de localStorage.
+          Si (datos !== null) devuelve JSON.parse(datos); si no, devuelve [].
+*/
+export function guardarCarrito(carrito){
+        sessionStorage.setItem('carritoActual', JSON.stringify(carrito));
+
+}
+
+export function obtenerCarrito(){
+        const datos = sessionStorage.getItem('carritoActual');
+        if(datos !== null ){
+                return JSON.parse(datos);
+        }
+        return [];
+        
+}
+export function guardarHistorial(ventas){
+        localStorage.setItem('historialVentas', JSON.stringify(ventas));
+}
+
+export function obtenerHistorial(){
+        const datos = localStorage.getItem('historialVentas');
+        if(datos !== null ){
+                return JSON.parse(datos);
+        }
+        return [];
+}

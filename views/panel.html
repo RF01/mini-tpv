@@ -22,3 +22,37 @@
               - <button type="button" id="btn-finalizar">Finalizar venta</button>
   TODO 4: Antes del cierre del body, enlaza ../js/views/panelView.js con <script type="module" src="..."></script>.
 -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="../css/styles.css">
+
+</head>
+<body>
+  <header>
+    <h1>Mini-TPV — Panel</h1>
+    <p>Cajero: <span id="nombre-cajero"></span></p>
+    <p>Oferta flash: <span id="temporizador">60</span>s</p>
+  </header>
+  <main class="panel-grid">
+    <section>
+      <h2>Catálogo</h2>
+              <input type="text" id="buscador" placeholder="Buscar producto...">
+               <!-- (se llenará por DOM desde JS) -->
+              <div id="lista-catalogo"></div> 
+
+    </section>
+    <section>
+       <h2>Carrito</h2>
+          <!-- (se llenará por DOM desde JS) -->
+            <ul id="lista-carrito"></ul>    
+            <p>Total: <strong id="total-carrito">0.00</strong> €</p>
+            <button type="button" id="btn-finalizar">Finalizar venta</button>
+    </section>
+  </main>
+  <script type="module" src="../js/views/panelView.js"></script>
+</body>
+</html>
